@@ -38,10 +38,11 @@ Turns noisy logs into a ranked list of problems, each linked to a runbook.
 | [Prediction_Of_Chronic_Disease](https://github.com/Sudhanshu1919/Prediction_Of_Chronic_Disease) | Compares machine learning models for predicting chronic kidney disease | scikit-learn, XGBoost, Keras |
 | [Connect_4](https://github.com/Sudhanshu1919/Connect_4) | Game AI that searches 5 moves ahead | Python, minimax with alpha-beta pruning |
 
-**Code not public**
+**Code not on this profile**
 
 | Project | What it does | Built with |
 |---|---|---|
+| Hotel Vendor Selection Platform | Procurement workflow from quotes to contracts. LLMs read vendor quotes and draft negotiation advice | Flask, SQLAlchemy, LangChain |
 | Guest Agent Framework | Session agent with graph memory. Each LLM decision is checked against a schema, with a rule-based fallback | FastAPI, Neo4j, Redis, Groq |
 | ComplyIQ | Compliance document Q&A that keeps confidential files on local models | React, FastAPI, Ollama, Azure OpenAI |
 | Anomaly Desk | Explains flagged trades using each instrument's own baseline | FastAPI, Streamlit |
@@ -50,7 +51,6 @@ Turns noisy logs into a ranked list of problems, each linked to a runbook.
 ## At work
 
 - **Multi-agent evaluation framework:** agents for web testing, test data and a RAG chatbot, with quality scoring, red-team tests and tracing that attach to each one. LangGraph, Temporal, DeepEval, DeepTeam, LangSmith.
-- **AI-assisted vendor selection:** LLMs read unstructured quotes and draft negotiation advice. Flask, SQLAlchemy, LangChain.
 - **Enterprise RAG:** connects internal knowledge bases to LLMs for documentation and support. LangChain, FAISS.
 
 ## Tech stack
